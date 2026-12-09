@@ -7,3 +7,10 @@
 - Commit messages: a `feat:`/`fix:`/`refactor:`/`chore:` prefix, a short summary, and a body saying what changed and why
 - Batch related changes into one push (a push to `main` deploys); never force-push `main`
 
+## Code Standards
+
+- TypeScript strict mode
+- Next.js App Router
+- Tailwind CSS for styling
+- Run `npm run lint` before committing
+- Run `npm run build` to verify no type errors
